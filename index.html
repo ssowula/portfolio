@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Sylwester Sowula</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="#home" class="logo"></a>
+            
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Start</a></li>
+                <li><a href="#about">O mnie</a></li>
+                <li><a href="#projects">Projekty</a></li>
+                <li><a href="#contact">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home">
+    <div class="hero-content">
+        <h1>Sylwester Sowula</h1>
+        <p>Data Analyst & Backend Developer</p>
+        <a href="#projects" class="btn">Zobacz moje projekty</a>
+    </div>
+</section>
+
+    <section id="about">
+        <h2>O mnie</h2>
+        <div class="about-content">
+            <p>Interesuję się szeroko pojętą pracą z danymi – od ich pozyskiwania, czyszczenia i standaryzacji, aż po analizę i wizualizację. Szczególnie dobrze odnajduję się w analizie danych oraz wyciąganiu wniosków biznesowych.
+                W trakcie studiów zdobyłem również doświadczenie w programowaniu – zarówno backend, jak i frontend. Dzięki temu nie ograniczam się wyłącznie do analizy danych i jestem otwarty również na role programistyczne.
+            </p>
+            <div class="skills-tags">
+    <span class="tag">Python</span>
+    <span class="tag">R</span>
+    <span class="tag">SQL</span>
+    <span class="tag">Power BI</span>
+    <span class="tag">C# / .NET</span>
+    <span class="tag">Git</span>
+</div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>Moje Projekty</h2>
+        
+        <div class="projects-container">
+    <article class="project-item">
+        <h3>Globalna analiza wskaźnika samobójstw</h3>
+        <div class="project-tags">
+            <span class="ptag ptag-r">R</span>
+            <span class="ptag ptag-data">Data Cleaning</span>
+            <span class="ptag ptag-data">EDA</span>
+        </div>
+        <p>Szczegółowa analiza współczynnika samobójstw na przestrzeni lat w ujęciu globalnym, z uwzględnieniem podziału na płeć. W ramach projektu przeprowadziłem proces oczyszczenia oraz scalenia danych pochodzących z różnych źródeł (WHO i Our World in Data). Dodatkowo zbadałem korelację między wskaźnikiem a wybranymi czynnikami społeczno-ekonomicznymi.</p>
+        <a href="https://ssowula.github.io/Analiza-wskaznika-samobojstw/" target="_blank">Zobacz raport</a>
+    </article>
+
+    <article class="project-item">
+        <h3>Prognozowanie przyznania kredytu</h3>
+        <div class="project-tags">
+            <span class="ptag ptag-python">Python</span>
+            <span class="ptag ptag-ml">Machine Learning</span>
+            <span class="ptag ptag-data">Data Cleaning</span>
+            <span class="ptag ptag-data">Prognoza</span> 
+        </div>
+        <p>Projekt w Pythonie łączący eksploracyjną analizę danych (EDA) z uczeniem maszynowym. Zbudowałem model Random Forest, który przewiduje przyznanie kredytu ze skutecznością 98%. Przed trenowaniem oczyściłem dane oraz dokonałem mapowania. Analiza wykazała, że to historia kredytowa jest kluczowym czynnikiem dla banku.</p>
+        <a href="https://ssowula.github.io/Bank-Loan-Approval-Predictor/" target="_blank">Zobacz raport</a>
+    </article>
+
+    <article class="project-item">
+        <h3>GDP vs Happiness</h3>
+        <div class="project-tags">
+            <span class="ptag ptag-r">R</span>
+            <span class="ptag ptag-rshiny">R Shiny</span>
+        </div>
+        <p>Interaktywna aplikacja badająca wpływ PKB per capita na poziom zadowolenia z życia (2014-2023). Za pomocą pakietów dplyr i ggplot2 połączyłem i zwizualizowałem dane z Our World in Data. Analiza udowodniła silną korelację logarytmiczną – wzrost bogactwa w biedniejszych państwach znacznie szybciej podnosi poziom szczęścia.</p>
+        <a href="https://adlukasik.github.io/gdp-happiness-shiny-analysis/app/" target="_blank">Zobacz raport</a>
+        <a href="https://ssowula.shinyapps.io/gdp-vs-happiness/" target="_blank">Zobacz aplikację</a>
+    </article>
+
+    <article class="project-item">
+        <h3>Modelowanie cen mieszkań w Polsce</h3>
+        <div class="project-tags">
+            <span class="ptag ptag-r">R</span>
+            <span class="ptag ptag-data">Prognoza</span>
+            <span class="ptag ptag-data">Data Cleaning</span>
+        </div>
+        <p>Grupowy projekt w języku R, którego celem była analiza i predykcja cen nieruchomości. Praca obejmowała badanie korelacji, analizę rozkładów oraz budowę modeli regresji liniowej (wykorzystując metodę krokową AIC i metodę Hellwiga). Ostateczny model przewiduje ceny z błędem na poziomie około 15%.</p>
+        <a href="https://ssowula.github.io/housing-prices-poland/" target="_blank">Zobacz raport</a>
+    </article>
+
+    <article class="project-item">
+        <h3>Habit Tracker</h3>
+        <div class="project-tags">
+            <span class="ptag ptag-python">Python</span>
+            <span class="ptag ptag-js">JavaScript</span>
+            <span class="ptag ptag-html">HTML/CSS</span>
+            <span class="ptag ptag-sql">SQLite</span>
+        </div>
+        <p>Aplikacja typu fullstack do zarządzania nawykami. Backend napisałem w Pythonie (FastAPI), a stronę wizualną w HTML, CSS i JS. Projekt korzysta z relacyjnej bazy danych SQLite oraz bezpiecznego systemu logowania na tokeny JWT. Użytkownik może dodawać, usuwać i odhaczać zadania z różną częstotliwością.</p>
+        <a href="https://huggingface.co/spaces/ssowula/HabitTracker" target="_blank">Zobacz aplikację</a>
+    </article>
+
+    <article class="project-item">
+        <h3>Uczelniany e-dziennik</h3>
+        <div class="project-tags">
+            <span class="ptag ptag-csharp">C#</span>
+            <span class="ptag ptag-csharp">.NET</span>
+        </div>
+        <p>Projekt w C# (.NET) oparty w całości na programowaniu obiektowym (OOP). Aplikacja służy do zarządzania strukturą uczelni: studentami, prowadzącymi i systemem ocen. W kodzie wykorzystałem interfejsy, dziedziczenie oraz polimorfizm. Główną logikę pokryłem testami jednostkowymi w MSTest.</p>
+        <a href="https://github.com/ssowula/Uczelniany_dziennik_elektroniczny" target="_blank">Zobacz repozytorium</a>
+    </article>
+</div>
+    </section>
+
+    <section id="contact">
+        <h2>Kontakt</h2>
+        <div class="contact-content">
+            <p>
+                Szukam miejsca, w którym będę mógł rozwijać się w obszarze pracy z danymi oraz analityki. Jestem również otwarty na stanowiska programistyczne (backend/full-stack), jeśli pozwolą mi rozwijać umiejętności techniczne i pracować przy realnych projektach. Zapraszam do kontaktu!
+            </p>
+            <a href="mailto:Sylwester.Sowula@gmail.com" class="btn">Napisz do mnie</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Sylwester Sowula</p>
+    </footer>
+    <script src="main.js"></script>
+</body>
+</html>
